@@ -5,7 +5,14 @@
 <link>https://www.provincia.mantova.it/</link>
 <description>Feed RSS non ufficiale che aggrega comunicati stampa, notizie ed eventi pubblicati dalla Provincia di Mantova. Non è un servizio ufficiale dell'ente.</description>
 <language>it-IT</language>
-<lastBuildDate>Mon, 30 Nov 2026 16:01:33 +0100</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 18:01:35 +0100</lastBuildDate>
+<item>
+<title>Rifacimento di un giunto, chiusa la rampa di accesso alla Sp ex Ss 236 bis</title>
+<link>https://www.provincia.mantova.it/news_detail.jsp?GTemplate=default.jsp&amp;ID_NEWS=3965&amp;areaNews=11</link>
+<guid isPermaLink="true">https://www.provincia.mantova.it/news_detail.jsp?GTemplate=default.jsp&amp;ID_NEWS=3965&amp;areaNews=11</guid>
+<pubDate>Mon, 30 Nov 2026 15:57:53 +0100</pubDate>
+<description>Dalle 9.30 alle 22 di martedì 1 dicembre 2026</description>
+</item>
 <item>
 <title>Dissesto della sommitŕ arginale, interrotto tratto della ciclovia Sole tra Chiavica Travata e Governolo</title>
 <link>https://www.provincia.mantova.it/cs_context.jsp?ID_LINK=41&amp;area=37&amp;id_context=24229&amp;COL0003=1&amp;COL0003=2&amp;COL0003=3</link>
@@ -418,13 +425,6 @@
 <guid isPermaLink="true">https://www.provincia.mantova.it/news_detail.jsp?GTemplate=default.jsp&amp;ID_NEWS=3934&amp;areaNews=11</guid>
 <pubDate>Thu, 06 Aug 2026 16:17:42 +0100</pubDate>
 <description></description>
-</item>
-<item>
-<title>Fiera delle Grazie, modifiche alla viabilità e istituzione di attraversamenti pedonali</title>
-<link>https://www.provincia.mantova.it/news_detail.jsp?GTemplate=default.jsp&amp;ID_NEWS=3932&amp;areaNews=11</link>
-<guid isPermaLink="true">https://www.provincia.mantova.it/news_detail.jsp?GTemplate=default.jsp&amp;ID_NEWS=3932&amp;areaNews=11</guid>
-<pubDate>Wed, 05 Aug 2026 15:30:27 +0100</pubDate>
-<description>Dal 14 al 17 agosto 2026</description>
 </item>
 </channel>
 </rss>
