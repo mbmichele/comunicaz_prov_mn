@@ -5,13 +5,20 @@
 <link>https://www.provincia.mantova.it/</link>
 <description>Feed RSS non ufficiale che aggrega comunicati stampa, notizie ed eventi pubblicati dalla Provincia di Mantova. Non è un servizio ufficiale dell'ente.</description>
 <language>it-IT</language>
-<lastBuildDate>Fri, 04 Dec 2026 11:31:45 +0100</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 12:01:28 +0100</lastBuildDate>
 <item>
 <title>Emiliano Toso porta Incantesimi a Mantova:  il nuovo album sarŕ proposto nel concerto in programma al Teatro Scientifico del Bibiena</title>
 <link>https://www.provincia.mantova.it/events_detail.jsp?IDAREA=35&amp;ID_EVENT=1571&amp;GTEMPLATE=events.jsp</link>
 <guid isPermaLink="true">https://www.provincia.mantova.it/events_detail.jsp?IDAREA=35&amp;ID_EVENT=1571&amp;GTEMPLATE=events.jsp</guid>
 <pubDate>Tue, 08 Dec 2026 00:00:00 +0100</pubDate>
 <description>Concerto</description>
+</item>
+<item>
+<title>Lunedì 7 dicembre 2026 uffici della Provincia chiusi</title>
+<link>https://www.provincia.mantova.it/news_detail.jsp?GTemplate=default.jsp&amp;ID_NEWS=3966&amp;areaNews=11</link>
+<guid isPermaLink="true">https://www.provincia.mantova.it/news_detail.jsp?GTemplate=default.jsp&amp;ID_NEWS=3966&amp;areaNews=11</guid>
+<pubDate>Fri, 04 Dec 2026 11:38:54 +0100</pubDate>
+<description></description>
 </item>
 <item>
 <title>Notte di luce, presentata la 33esima edizione del Presepe vivente di san Biagio</title>
@@ -418,13 +425,6 @@
 <guid isPermaLink="true">https://www.provincia.mantova.it/news_detail.jsp?GTemplate=default.jsp&amp;ID_NEWS=3928&amp;areaNews=11</guid>
 <pubDate>Tue, 21 Jul 2026 12:23:31 +0100</pubDate>
 <description>Presentazione proposte entro il 30 settembre 2026</description>
-</item>
-<item>
-<title>Nuovo cedimento dell'Alto Polesana tra Mantova e Roncoferraro</title>
-<link>https://www.provincia.mantova.it/news_detail.jsp?GTemplate=default.jsp&amp;ID_NEWS=3927&amp;areaNews=11</link>
-<guid isPermaLink="true">https://www.provincia.mantova.it/news_detail.jsp?GTemplate=default.jsp&amp;ID_NEWS=3927&amp;areaNews=11</guid>
-<pubDate>Tue, 21 Jul 2026 09:53:56 +0100</pubDate>
-<description>Le deviazioni per l'interruzione della strada</description>
 </item>
 </channel>
 </rss>
