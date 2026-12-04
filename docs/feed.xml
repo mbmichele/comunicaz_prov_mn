@@ -5,13 +5,20 @@
 <link>https://www.provincia.mantova.it/</link>
 <description>Feed RSS non ufficiale che aggrega comunicati stampa, notizie ed eventi pubblicati dalla Provincia di Mantova. Non è un servizio ufficiale dell'ente.</description>
 <language>it-IT</language>
-<lastBuildDate>Fri, 04 Dec 2026 12:01:28 +0100</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 14:01:23 +0100</lastBuildDate>
 <item>
 <title>Emiliano Toso porta Incantesimi a Mantova:  il nuovo album sarŕ proposto nel concerto in programma al Teatro Scientifico del Bibiena</title>
 <link>https://www.provincia.mantova.it/events_detail.jsp?IDAREA=35&amp;ID_EVENT=1571&amp;GTEMPLATE=events.jsp</link>
 <guid isPermaLink="true">https://www.provincia.mantova.it/events_detail.jsp?IDAREA=35&amp;ID_EVENT=1571&amp;GTEMPLATE=events.jsp</guid>
 <pubDate>Tue, 08 Dec 2026 00:00:00 +0100</pubDate>
 <description>Concerto</description>
+</item>
+<item>
+<title>Colline Moreniche del Garda, territorio di tradizioni autentiche</title>
+<link>https://www.provincia.mantova.it/cs_context.jsp?ID_LINK=41&amp;area=37&amp;id_context=24239&amp;COL0003=1&amp;COL0003=2&amp;COL0003=3</link>
+<guid isPermaLink="true">https://www.provincia.mantova.it/cs_context.jsp?ID_LINK=41&amp;area=37&amp;id_context=24239&amp;COL0003=1&amp;COL0003=2&amp;COL0003=3</guid>
+<pubDate>Fri, 04 Dec 2026 12:03:00 +0100</pubDate>
+<description></description>
 </item>
 <item>
 <title>Lunedì 7 dicembre 2026 uffici della Provincia chiusi</title>
@@ -179,13 +186,6 @@
 <link>https://www.provincia.mantova.it/cs_context.jsp?ID_LINK=41&amp;area=37&amp;id_context=24212&amp;COL0003=1&amp;COL0003=2</link>
 <guid isPermaLink="true">https://www.provincia.mantova.it/cs_context.jsp?ID_LINK=41&amp;area=37&amp;id_context=24212&amp;COL0003=1&amp;COL0003=2</guid>
 <pubDate>Fri, 20 Nov 2026 11:24:00 +0100</pubDate>
-<description></description>
-</item>
-<item>
-<title>Festival del libro e della cultura sportiva 2026, da lunedě sei giorni di eventi</title>
-<link>https://www.provincia.mantova.it/cs_context.jsp?ID_LINK=41&amp;area=37&amp;id_context=24211&amp;COL0003=1&amp;COL0003=2&amp;COL0003=3</link>
-<guid isPermaLink="true">https://www.provincia.mantova.it/cs_context.jsp?ID_LINK=41&amp;area=37&amp;id_context=24211&amp;COL0003=1&amp;COL0003=2&amp;COL0003=3</guid>
-<pubDate>Fri, 20 Nov 2026 10:49:00 +0100</pubDate>
 <description></description>
 </item>
 <item>
