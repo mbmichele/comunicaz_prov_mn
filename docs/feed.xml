@@ -5,13 +5,27 @@
 <link>https://www.provincia.mantova.it/</link>
 <description>Feed RSS non ufficiale che aggrega comunicati stampa, notizie ed eventi pubblicati dalla Provincia di Mantova. Non è un servizio ufficiale dell'ente.</description>
 <language>it-IT</language>
-<lastBuildDate>Fri, 11 Dec 2026 16:01:27 +0100</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 18:01:29 +0100</lastBuildDate>
 <item>
 <title>La gestione delle alberature nei centri urbani</title>
 <link>https://www.provincia.mantova.it/events_detail.jsp?IDAREA=35&amp;ID_EVENT=1580&amp;GTEMPLATE=events.jsp</link>
 <guid isPermaLink="true">https://www.provincia.mantova.it/events_detail.jsp?IDAREA=35&amp;ID_EVENT=1580&amp;GTEMPLATE=events.jsp</guid>
 <pubDate>Fri, 18 Dec 2026 00:00:00 +0100</pubDate>
 <description>Convegno Casa del Mantegna Ore 9</description>
+</item>
+<item>
+<title>Provinciale Marmirolo - Volta, nuovi limiti di velocitŕ tra Pozzolo e Volta</title>
+<link>https://www.provincia.mantova.it/cs_context.jsp?ID_LINK=41&amp;area=37&amp;id_context=24247&amp;COL0003=1&amp;COL0003=2&amp;COL0003=3</link>
+<guid isPermaLink="true">https://www.provincia.mantova.it/cs_context.jsp?ID_LINK=41&amp;area=37&amp;id_context=24247&amp;COL0003=1&amp;COL0003=2&amp;COL0003=3</guid>
+<pubDate>Fri, 11 Dec 2026 16:50:00 +0100</pubDate>
+<description>Semaforo per l’attraversamento pedonale</description>
+</item>
+<item>
+<title>Rotatoria del Contino, piů sicurezza e traffico scorrevole tra Mantova e Brescia</title>
+<link>https://www.provincia.mantova.it/cs_context.jsp?ID_LINK=41&amp;area=37&amp;id_context=24246&amp;COL0003=1&amp;COL0003=2</link>
+<guid isPermaLink="true">https://www.provincia.mantova.it/cs_context.jsp?ID_LINK=41&amp;area=37&amp;id_context=24246&amp;COL0003=1&amp;COL0003=2</guid>
+<pubDate>Fri, 11 Dec 2026 16:11:00 +0100</pubDate>
+<description></description>
 </item>
 <item>
 <title>Assemblea dei Sindaci mercoledì 16 dicembre 2026</title>
@@ -182,25 +196,11 @@
 <description></description>
 </item>
 <item>
-<title>Sport come antidoto alle dipendenze</title>
-<link>https://www.provincia.mantova.it/cs_context.jsp?ID_LINK=41&amp;area=37&amp;id_context=24221&amp;COL0003=1&amp;COL0003=2</link>
-<guid isPermaLink="true">https://www.provincia.mantova.it/cs_context.jsp?ID_LINK=41&amp;area=37&amp;id_context=24221&amp;COL0003=1&amp;COL0003=2</guid>
-<pubDate>Thu, 26 Nov 2026 12:25:00 +0100</pubDate>
-<description>Il messaggio uscito dal Festival del Libro e della Cultura sportiva</description>
-</item>
-<item>
 <title>Lavori al sovrappasso, senso unico lungo la Romana</title>
 <link>https://www.provincia.mantova.it/news_detail.jsp?GTemplate=default.jsp&amp;ID_NEWS=3963&amp;areaNews=11</link>
 <guid isPermaLink="true">https://www.provincia.mantova.it/news_detail.jsp?GTemplate=default.jsp&amp;ID_NEWS=3963&amp;areaNews=11</guid>
 <pubDate>Thu, 26 Nov 2026 11:16:51 +0100</pubDate>
 <description>Interrotta dalle ore 22 di venerdì 27 alle ore 20 di domenica 29 novembre la corsia da Cerese a Bagnolo</description>
-</item>
-<item>
-<title>Festival del libro e della cultura sportiva, gli appuntamenti di giovedě 26 novembre</title>
-<link>https://www.provincia.mantova.it/cs_context.jsp?ID_LINK=41&amp;area=37&amp;id_context=24220&amp;COL0003=1&amp;COL0003=2&amp;COL0003=3</link>
-<guid isPermaLink="true">https://www.provincia.mantova.it/cs_context.jsp?ID_LINK=41&amp;area=37&amp;id_context=24220&amp;COL0003=1&amp;COL0003=2&amp;COL0003=3</guid>
-<pubDate>Wed, 25 Nov 2026 13:07:00 +0100</pubDate>
-<description></description>
 </item>
 <item>
 <title>Cultura nei piccoli comuni, aperta la seconda edizione dellavviso pubblico</title>
