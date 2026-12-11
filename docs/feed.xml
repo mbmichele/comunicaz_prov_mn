@@ -5,13 +5,20 @@
 <link>https://www.provincia.mantova.it/</link>
 <description>Feed RSS non ufficiale che aggrega comunicati stampa, notizie ed eventi pubblicati dalla Provincia di Mantova. Non è un servizio ufficiale dell'ente.</description>
 <language>it-IT</language>
-<lastBuildDate>Fri, 11 Dec 2026 12:01:21 +0100</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 14:01:21 +0100</lastBuildDate>
 <item>
 <title>La gestione delle alberature nei centri urbani</title>
 <link>https://www.provincia.mantova.it/events_detail.jsp?IDAREA=35&amp;ID_EVENT=1580&amp;GTEMPLATE=events.jsp</link>
 <guid isPermaLink="true">https://www.provincia.mantova.it/events_detail.jsp?IDAREA=35&amp;ID_EVENT=1580&amp;GTEMPLATE=events.jsp</guid>
 <pubDate>Fri, 18 Dec 2026 00:00:00 +0100</pubDate>
 <description>Convegno Casa del Mantegna Ore 9</description>
+</item>
+<item>
+<title>Assemblea dei Sindaci mercoledì 16 dicembre 2026</title>
+<link>https://www.provincia.mantova.it/news_detail.jsp?GTemplate=default.jsp&amp;ID_NEWS=3968&amp;areaNews=11</link>
+<guid isPermaLink="true">https://www.provincia.mantova.it/news_detail.jsp?GTemplate=default.jsp&amp;ID_NEWS=3968&amp;areaNews=11</guid>
+<pubDate>Fri, 11 Dec 2026 12:16:58 +0100</pubDate>
+<description>Ore 17</description>
 </item>
 <item>
 <title>Consiglio Provinciale mercoledì 16 dicembre 2026</title>
@@ -418,13 +425,6 @@
 <guid isPermaLink="true">https://www.provincia.mantova.it/news_detail.jsp?GTemplate=default.jsp&amp;ID_NEWS=3931&amp;areaNews=11</guid>
 <pubDate>Wed, 29 Jul 2026 14:57:06 +0100</pubDate>
 <description>Dal 30 luglio 2026  per il rifacimento della pavimentazione stradale</description>
-</item>
-<item>
-<title>Consiglio Provinciale venerdì 31 luglio 2026</title>
-<link>https://www.provincia.mantova.it/news_detail.jsp?GTemplate=default.jsp&amp;ID_NEWS=3930&amp;areaNews=11</link>
-<guid isPermaLink="true">https://www.provincia.mantova.it/news_detail.jsp?GTemplate=default.jsp&amp;ID_NEWS=3930&amp;areaNews=11</guid>
-<pubDate>Tue, 28 Jul 2026 09:46:06 +0100</pubDate>
-<description>Ore 20.45, Aula del Consiglio di Palazzo di Bagno</description>
 </item>
 </channel>
 </rss>
