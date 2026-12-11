@@ -5,13 +5,20 @@
 <link>https://www.provincia.mantova.it/</link>
 <description>Feed RSS non ufficiale che aggrega comunicati stampa, notizie ed eventi pubblicati dalla Provincia di Mantova. Non è un servizio ufficiale dell'ente.</description>
 <language>it-IT</language>
-<lastBuildDate>Fri, 11 Dec 2026 10:01:32 +0100</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 12:01:21 +0100</lastBuildDate>
 <item>
 <title>La gestione delle alberature nei centri urbani</title>
 <link>https://www.provincia.mantova.it/events_detail.jsp?IDAREA=35&amp;ID_EVENT=1580&amp;GTEMPLATE=events.jsp</link>
 <guid isPermaLink="true">https://www.provincia.mantova.it/events_detail.jsp?IDAREA=35&amp;ID_EVENT=1580&amp;GTEMPLATE=events.jsp</guid>
 <pubDate>Fri, 18 Dec 2026 00:00:00 +0100</pubDate>
 <description>Convegno Casa del Mantegna Ore 9</description>
+</item>
+<item>
+<title>Consiglio Provinciale mercoledì 16 dicembre 2026</title>
+<link>https://www.provincia.mantova.it/news_detail.jsp?GTemplate=default.jsp&amp;ID_NEWS=3967&amp;areaNews=11</link>
+<guid isPermaLink="true">https://www.provincia.mantova.it/news_detail.jsp?GTemplate=default.jsp&amp;ID_NEWS=3967&amp;areaNews=11</guid>
+<pubDate>Fri, 11 Dec 2026 11:27:24 +0100</pubDate>
+<description>Ore 18, Palazzo di Bagno</description>
 </item>
 <item>
 <title>Nuova rotatoria tra la S.P. n. 7 e la S.P. ex S.S. 236 "Goitese" in localitŕ Contino, domani venerdě 11 dicembre inaugurazione a Volta Mantovana</title>
@@ -418,13 +425,6 @@
 <guid isPermaLink="true">https://www.provincia.mantova.it/news_detail.jsp?GTemplate=default.jsp&amp;ID_NEWS=3930&amp;areaNews=11</guid>
 <pubDate>Tue, 28 Jul 2026 09:46:06 +0100</pubDate>
 <description>Ore 20.45, Aula del Consiglio di Palazzo di Bagno</description>
-</item>
-<item>
-<title>Lavori del Consorzio di Bonifica per ripresa di una frana: interrotta la Sp 80 a Roncoferraro</title>
-<link>https://www.provincia.mantova.it/news_detail.jsp?GTemplate=default.jsp&amp;ID_NEWS=3929&amp;areaNews=11</link>
-<guid isPermaLink="true">https://www.provincia.mantova.it/news_detail.jsp?GTemplate=default.jsp&amp;ID_NEWS=3929&amp;areaNews=11</guid>
-<pubDate>Tue, 21 Jul 2026 16:07:30 +0100</pubDate>
-<description>Dal 22 luglio 2026, dalle 6 alle 19</description>
 </item>
 </channel>
 </rss>
