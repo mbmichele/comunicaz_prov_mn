@@ -5,7 +5,7 @@
 <link>https://www.provincia.mantova.it/</link>
 <description>Feed RSS non ufficiale che aggrega comunicati stampa, notizie ed eventi pubblicati dalla Provincia di Mantova. Non è un servizio ufficiale dell'ente.</description>
 <language>it-IT</language>
-<lastBuildDate>Mon, 14 Dec 2026 16:01:39 +0100</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 18:01:33 +0100</lastBuildDate>
 <item>
 <title>La gestione delle alberature nei centri urbani</title>
 <link>https://www.provincia.mantova.it/events_detail.jsp?IDAREA=35&amp;ID_EVENT=1580&amp;GTEMPLATE=events.jsp</link>
@@ -105,6 +105,13 @@
 <description>Coinvolti 250 figuranti nelle sei rappresentazioni</description>
 </item>
 <item>
+<title>Portare la settimana corta anche al Gonzaga e al Falcone</title>
+<link>https://www.provincia.mantova.it/cs_context.jsp?ID_LINK=41&amp;area=37&amp;id_context=24250&amp;COL0003=2</link>
+<guid isPermaLink="true">https://www.provincia.mantova.it/cs_context.jsp?ID_LINK=41&amp;area=37&amp;id_context=24250&amp;COL0003=2</guid>
+<pubDate>Wed, 02 Dec 2026 16:29:00 +0100</pubDate>
+<description>Gruppo di lavoro ristretto per estensione esperienza di Mantova anche in tutta la provincia</description>
+</item>
+<item>
 <title>Distretti del Commercio 2026, cinque progetti di eccellenza e 2,6 milioni di euro per il Mantovano</title>
 <link>https://www.provincia.mantova.it/cs_context.jsp?ID_LINK=41&amp;area=37&amp;id_context=24234&amp;COL0003=1&amp;COL0003=2</link>
 <guid isPermaLink="true">https://www.provincia.mantova.it/cs_context.jsp?ID_LINK=41&amp;area=37&amp;id_context=24234&amp;COL0003=1&amp;COL0003=2</guid>
@@ -187,13 +194,6 @@
 <guid isPermaLink="true">https://www.provincia.mantova.it/news_detail.jsp?GTemplate=default.jsp&amp;ID_NEWS=3964&amp;areaNews=11</guid>
 <pubDate>Thu, 26 Nov 2026 16:55:30 +0100</pubDate>
 <description>Ore 17:30, Palazzo di Bagno</description>
-</item>
-<item>
-<title>Il vento tra i capelli - Voci di libertŕ dall'Afganistan</title>
-<link>https://www.provincia.mantova.it/cs_context.jsp?ID_LINK=41&amp;area=37&amp;id_context=24223&amp;COL0003=1&amp;COL0003=2&amp;COL0003=3</link>
-<guid isPermaLink="true">https://www.provincia.mantova.it/cs_context.jsp?ID_LINK=41&amp;area=37&amp;id_context=24223&amp;COL0003=1&amp;COL0003=2&amp;COL0003=3</guid>
-<pubDate>Thu, 26 Nov 2026 15:36:00 +0100</pubDate>
-<description>Appuntamento lunedě 30 novembre alle ore 18 alla Casa del Mantegna</description>
 </item>
 <item>
 <title>Lavori al sovrappasso, senso unico lungo la Romana</title>
