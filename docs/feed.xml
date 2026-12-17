@@ -5,13 +5,20 @@
 <link>https://www.provincia.mantova.it/</link>
 <description>Feed RSS non ufficiale che aggrega comunicati stampa, notizie ed eventi pubblicati dalla Provincia di Mantova. Non è un servizio ufficiale dell'ente.</description>
 <language>it-IT</language>
-<lastBuildDate>Thu, 17 Dec 2026 14:01:29 +0100</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 16:01:32 +0100</lastBuildDate>
 <item>
 <title>La gestione delle alberature nei centri urbani</title>
 <link>https://www.provincia.mantova.it/events_detail.jsp?IDAREA=35&amp;ID_EVENT=1580&amp;GTEMPLATE=events.jsp</link>
 <guid isPermaLink="true">https://www.provincia.mantova.it/events_detail.jsp?IDAREA=35&amp;ID_EVENT=1580&amp;GTEMPLATE=events.jsp</guid>
 <pubDate>Fri, 18 Dec 2026 00:00:00 +0100</pubDate>
 <description>Convegno Casa del Mantegna Ore 9</description>
+</item>
+<item>
+<title>Canone unico patrimoniale di concessione, autorizzazione o esposizione pubblicitaria, dall'1 gennaio 2027 nuovo regolamento</title>
+<link>https://www.provincia.mantova.it/cs_context.jsp?ID_LINK=41&amp;area=37&amp;id_context=24268&amp;COL0003=1&amp;COL0003=2</link>
+<guid isPermaLink="true">https://www.provincia.mantova.it/cs_context.jsp?ID_LINK=41&amp;area=37&amp;id_context=24268&amp;COL0003=1&amp;COL0003=2</guid>
+<pubDate>Thu, 17 Dec 2026 15:32:00 +0100</pubDate>
+<description></description>
 </item>
 <item>
 <title>RICOGNIZIONE PARTECIPAZIONI, MANTENIMENTO MA CON AZIONI DI RAZIONALIZZAZIONE PER AGIRE E FIERA MILLENARIA</title>
@@ -54,6 +61,13 @@
 <guid isPermaLink="true">https://www.provincia.mantova.it/cs_context.jsp?ID_LINK=41&amp;area=37&amp;id_context=24259&amp;COL0003=1&amp;COL0003=2</guid>
 <pubDate>Wed, 16 Dec 2026 19:31:00 +0100</pubDate>
 <description></description>
+</item>
+<item>
+<title>Rinnovo del Consiglio Provinciale, alle urne Sindaci e Consiglieri comunali</title>
+<link>https://www.provincia.mantova.it/cs_context.jsp?ID_LINK=41&amp;area=37&amp;id_context=24267&amp;COL0003=1&amp;COL0003=2</link>
+<guid isPermaLink="true">https://www.provincia.mantova.it/cs_context.jsp?ID_LINK=41&amp;area=37&amp;id_context=24267&amp;COL0003=1&amp;COL0003=2</guid>
+<pubDate>Wed, 16 Dec 2026 19:28:00 +0100</pubDate>
+<description>Si voterŕ sabato 19 dicembre 2026</description>
 </item>
 <item>
 <title>Ciclovia Mantova - Peschiera, interrotto tratto tra la Canottieri e strada Soave</title>
@@ -166,20 +180,6 @@
 <guid isPermaLink="true">https://www.provincia.mantova.it/cs_context.jsp?ID_LINK=41&amp;area=37&amp;id_context=24250&amp;COL0003=2</guid>
 <pubDate>Wed, 02 Dec 2026 16:29:00 +0100</pubDate>
 <description>Gruppo di lavoro ristretto per estensione esperienza di Mantova anche in tutta la provincia</description>
-</item>
-<item>
-<title>Distretti del Commercio 2026, cinque progetti di eccellenza e 2,6 milioni di euro per il Mantovano</title>
-<link>https://www.provincia.mantova.it/cs_context.jsp?ID_LINK=41&amp;area=37&amp;id_context=24234&amp;COL0003=1&amp;COL0003=2</link>
-<guid isPermaLink="true">https://www.provincia.mantova.it/cs_context.jsp?ID_LINK=41&amp;area=37&amp;id_context=24234&amp;COL0003=1&amp;COL0003=2</guid>
-<pubDate>Tue, 01 Dec 2026 13:11:00 +0100</pubDate>
-<description></description>
-</item>
-<item>
-<title>DEBITI FUORI BILANCIO, IL CONSIGLIO NE RICONSOCE LA LEGITTIMITA</title>
-<link>https://www.provincia.mantova.it/cs_context.jsp?ID_LINK=41&amp;area=37&amp;id_context=24233&amp;COL0003=2</link>
-<guid isPermaLink="true">https://www.provincia.mantova.it/cs_context.jsp?ID_LINK=41&amp;area=37&amp;id_context=24233&amp;COL0003=2</guid>
-<pubDate>Mon, 30 Nov 2026 18:49:00 +0100</pubDate>
-<description></description>
 </item>
 <item>
 <title>Rifacimento di un giunto, chiusa la rampa di accesso alla Sp ex Ss 236 bis</title>
