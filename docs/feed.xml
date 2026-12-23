@@ -5,7 +5,21 @@
 <link>https://www.provincia.mantova.it/</link>
 <description>Feed RSS non ufficiale che aggrega comunicati stampa, notizie ed eventi pubblicati dalla Provincia di Mantova. Non è un servizio ufficiale dell'ente.</description>
 <language>it-IT</language>
-<lastBuildDate>Wed, 23 Dec 2026 12:01:43 +0100</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 14:01:39 +0100</lastBuildDate>
+<item>
+<title>Uffici della Provincia chiusi il 24 e il 31 dicembre 2026</title>
+<link>https://www.provincia.mantova.it/news_detail.jsp?GTemplate=default.jsp&amp;ID_NEWS=3972&amp;areaNews=11</link>
+<guid isPermaLink="true">https://www.provincia.mantova.it/news_detail.jsp?GTemplate=default.jsp&amp;ID_NEWS=3972&amp;areaNews=11</guid>
+<pubDate>Wed, 23 Dec 2026 12:58:40 +0100</pubDate>
+<description></description>
+</item>
+<item>
+<title>I miei diritti sul lavoro - Come difendermi dalle discriminazioni</title>
+<link>https://www.provincia.mantova.it/news_detail.jsp?GTemplate=default.jsp&amp;ID_NEWS=3971&amp;areaNews=11</link>
+<guid isPermaLink="true">https://www.provincia.mantova.it/news_detail.jsp?GTemplate=default.jsp&amp;ID_NEWS=3971&amp;areaNews=11</guid>
+<pubDate>Wed, 23 Dec 2026 12:33:09 +0100</pubDate>
+<description></description>
+</item>
 <item>
 <title>Tangenzialde di Goito, prosegue il confronto sulle indennitŕ di esproprio</title>
 <link>https://www.provincia.mantova.it/cs_context.jsp?ID_LINK=41&amp;area=37&amp;id_context=24272&amp;COL0003=1&amp;COL0003=2</link>
@@ -19,13 +33,6 @@
 <guid isPermaLink="true">https://www.provincia.mantova.it/news_detail.jsp?GTemplate=default.jsp&amp;ID_NEWS=3970&amp;areaNews=11</guid>
 <pubDate>Sun, 20 Dec 2026 13:39:03 +0100</pubDate>
 <description></description>
-</item>
-<item>
-<title>Il 6 gennaio 2027 presepe vivente a Torre d'Oglio</title>
-<link>https://www.provincia.mantova.it/news_detail.jsp?GTemplate=default.jsp&amp;ID_NEWS=3969&amp;areaNews=11</link>
-<guid isPermaLink="true">https://www.provincia.mantova.it/news_detail.jsp?GTemplate=default.jsp&amp;ID_NEWS=3969&amp;areaNews=11</guid>
-<pubDate>Fri, 18 Dec 2026 12:26:40 +0100</pubDate>
-<description>Ponte interrotto dalle 13 alle 19</description>
 </item>
 <item>
 <title>La gestione delle alberature nei centri urbani</title>
@@ -418,13 +425,6 @@
 <guid isPermaLink="true">https://www.provincia.mantova.it/news_detail.jsp?GTemplate=default.jsp&amp;ID_NEWS=3935&amp;areaNews=11</guid>
 <pubDate>Thu, 13 Aug 2026 17:49:55 +0100</pubDate>
 <description>Presentazione domande entro mercoledì 2 settembre ore 12</description>
-</item>
-<item>
-<title>Programma triennale degli acquisti di forniture e servizi 2027 - 2029</title>
-<link>https://www.provincia.mantova.it/news_detail.jsp?GTemplate=default.jsp&amp;ID_NEWS=3934&amp;areaNews=11</link>
-<guid isPermaLink="true">https://www.provincia.mantova.it/news_detail.jsp?GTemplate=default.jsp&amp;ID_NEWS=3934&amp;areaNews=11</guid>
-<pubDate>Thu, 06 Aug 2026 16:17:42 +0100</pubDate>
-<description></description>
 </item>
 </channel>
 </rss>
